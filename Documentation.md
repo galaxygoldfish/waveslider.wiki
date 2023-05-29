@@ -59,7 +59,19 @@ By default, the wave animates indefinitely and flattens when the user adjusts th
 
 To experiment with the different animation options, [download the demo application](https://github.com/galaxygoldfish/waveslider/releases/download/v0.0.1/demo.apk)
 
+<img src="https://github.com/galaxygoldfish/waveslider/assets/77251765/5ffc2198-b609-4648-93ff-e599c51ffb3f" align="right" />
+
+### Blocking user input
+
+```WaveSlider``` supports the enabled/disabled state with identical behavior to the Material ```Slider``` component; simply supply the ```enabled``` parameter to the composable. When the slider is disabled, it will not respond to user input, the animation will stop and separate disabled state colors will be used. 
+
+```kotlin
+WaveSlider(
+    ..
+    enabled = false
+)
+```
 
 ### Customizing colors
 
-The ```WaveSlider``` allows customization of colors similar to the Material ```Slider``` composable, however it uses a separate class. 
+The ```WaveSlider``` allows customization of colors similar to the Material ```Slider``` composable, however it uses a separate class.  
