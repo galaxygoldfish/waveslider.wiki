@@ -88,4 +88,31 @@ WaveSlider(
 ``` 
 ![WaveSliderColorDiagram](https://github.com/galaxygoldfish/waveslider/assets/77251765/bb7489db-c591-4b9a-96cd-86eb0ba026f1)
 
+### Customizing the thumb
 
+The WaveSlider library offers 4 pre-made thumb components that you can use, or you can create your own custom thumb if needed. If you are creating your own thumb, you can use ```LocalThumbColor.current``` as the main color to match the rest of the slider colors.
+
+Using a built-in thumb:
+```kotlin
+WaveSlider(
+    ..
+    thumb = {
+        DiamondThumb()
+    }
+)
+```
+
+Using a custom thumb:
+```kotlin
+WaveSlider(
+   ..
+   thumb = {
+       Box(
+           modifier = Modifier.clip(RoundedCornerShape(35.dp)
+                          .background(LocalThumbColor.current) // Use this to match the slider colors
+       ) { .. }
+   }
+)
+```
+
+![WaveSliderThumbOptions](https://github.com/galaxygoldfish/waveslider/assets/77251765/e76c5aa2-0d42-4946-9a02-0873a3c7774d)
