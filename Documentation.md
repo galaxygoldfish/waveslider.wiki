@@ -63,10 +63,11 @@ To experiment with the different animation options, [download the demo applicati
 
 ### Blocking user input
 
-```WaveSlider``` supports the enabled/disabled state with identical behavior to the Material ```Slider``` component; simply supply the ```enabled``` parameter to the composable. When the slider is disabled, it will not respond to user input, the animation will stop and separate disabled state colors will be used. 
+```WaveSlider``` supports the enabled/disabled state with identical behavior to the Material ```Slider``` component. When the slider is disabled, it will not respond to user input, the animation will stop and separate disabled state colors will be used. 
 
 ```kotlin
 WaveSlider(
+    ..
     enabled = false
 )
 ```
@@ -77,6 +78,7 @@ The ```WaveSlider``` allows customization of colors similar to the Material ```S
 
 ```kotlin
 WaveSlider(
+     ..
      colors = WaveSliderDefaults.colors(
           thumbColor = MaterialTheme.colorScheme.primary,
           activeTrackColor = MaterialTheme.colorScheme.primaryContainer 
