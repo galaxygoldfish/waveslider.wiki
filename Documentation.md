@@ -39,3 +39,27 @@ The main component of the library is the ```WaveSlider()``` composable, which ca
      onValueChange = { sliderValue = it }
 )
 ```
+
+
+### Customizing animation
+
+By default, the wave animates indefinitely and flattens when the user adjusts the slider, however this behavior is customizable with the [WaveAnimationOptions](https://github.com/galaxygoldfish/waveslider/blob/main/waveslider/src/main/java/com/galaxygoldfish/waveslider/WaveAnimationOptions.kt) class. To use it, supply an instance of that class for the ```animationOptions``` parameter.
+
+```kotlin
+ WaveSlider(
+     ..
+     animationOptions = WaveAnimationOptions(
+          animateWave = true, // Whether to animate the wave
+          reverseDirection = false, // When true, the wave's direction will be to the left
+          flatlineOnDrag = true, // Whether to flatten the wave when dragging the slider
+          reverseFlatline = false // When true, the slider will be flat by default and wavy when dragg# ing
+     )
+)
+```
+
+To experiment with the different animation options, [download the demo application](https://github.com/galaxygoldfish/waveslider/releases/download/v0.0.1/demo.apk)
+
+
+### Customizing colors
+
+The ```WaveSlider``` allows customization of colors similar to the Material ```Slider``` composable, however it uses a separate class. 
