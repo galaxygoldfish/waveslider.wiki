@@ -117,6 +117,17 @@ WaveSlider(
 
 ![WaveSliderThumbOptions](https://github.com/galaxygoldfish/waveslider/assets/77251765/e76c5aa2-0d42-4946-9a02-0873a3c7774d)
 
+### Customizing the wave
+
+Additionally, if you would like to fine tune the amplitude and frequency of the wave, you may supply them as float values to the composable. Keep in mind that it is a sine wave and the default amplitude is 15F and frequency is 0.07F
+
+```kotlin
+WavySlider(
+    ..
+    amplitude = 20F,
+    frequency = 0.05F
+)
+```
 
 ### Contributing
 
