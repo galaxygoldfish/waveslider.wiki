@@ -73,4 +73,14 @@ WaveSlider(
 
 ### Customizing colors
 
-The ```WaveSlider``` allows customization of colors similar to the Material ```Slider``` composable, however it uses a separate class.  
+The ```WaveSlider``` allows customization of colors similar to the Material ```Slider``` composable, however it uses a separate [WaveSliderColors](https://github.com/galaxygoldfish/waveslider/blob/main/waveslider/src/main/java/com/galaxygoldfish/waveslider/WaveSliderColors.kt) class. To use it, you can create an instance using the ```WaveSliderDefaults.colors()``` method:
+
+```kotlin
+WaveSlider(
+     colors = WaveSliderDefaults.colors(
+          thumbColor = MaterialTheme.colorScheme.primary,
+          activeTrackColor = MaterialTheme.colorScheme.primaryContainer 
+          ..
+     )
+)
+``` 
