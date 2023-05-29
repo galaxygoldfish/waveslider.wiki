@@ -57,7 +57,7 @@ By default, the wave animates indefinitely and flattens when the user adjusts th
 )
 ```
 
-To experiment with the different animation options, [download the demo application](https://github.com/galaxygoldfish/waveslider/releases/download/v0.0.1/demo.apk)
+To experiment with the different animation options, [download the demo application](https://github.com/galaxygoldfish/waveslider/releases)
 
 <img src="https://github.com/galaxygoldfish/waveslider/assets/77251765/5ffc2198-b609-4648-93ff-e599c51ffb3f" align="right" />
 
@@ -90,7 +90,7 @@ WaveSlider(
 
 ### Customizing the thumb
 
-The WaveSlider library offers 4 pre-made thumb components that you can use, or you can create your own custom thumb if needed. If you are creating your own thumb, you can use ```LocalThumbColor.current``` as the main color to match the rest of the slider colors.
+The WaveSlider library offers 4 pre-made thumb components that you can use, or you can create your own custom thumb if needed. If you are creating your own thumb, you can use ```LocalThumbColor.current``` as the main color to match the rest of the slider colors. To test out the included thumb components, check out the [demo app](https://github.com/galaxygoldfish/waveslider/releases)
 
 Using a built-in thumb:
 ```kotlin
