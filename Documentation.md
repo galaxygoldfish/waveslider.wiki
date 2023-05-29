@@ -86,3 +86,6 @@ WaveSlider(
      )
 )
 ``` 
+![WaveSliderColorDiagram](https://github.com/galaxygoldfish/waveslider/assets/77251765/bb7489db-c591-4b9a-96cd-86eb0ba026f1)
+
+
