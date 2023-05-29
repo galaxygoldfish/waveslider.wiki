@@ -131,4 +131,4 @@ WavySlider(
 
 ### Contributing
 
-As always, if you run into any bug or unwanted behavior, or have a feature to add, please open an issue or pull request 👨🏻‍💻
+If you run into any bug or unwanted behavior, or have a feature to add, please open an issue or pull request 👨🏻‍💻
