@@ -25,4 +25,17 @@ dependencies {
 
 ### Using the composable
 
-The main component of the library is the ```WaveSlider()``` composable, which can be used in any ```@Composable``` function context.
+The main component of the library is the ```WaveSlider()``` composable, which can be used in any ```@Composable``` function context. Here is an example of the most basic use case:
+
+
+<img src="https://github.com/galaxygoldfish/waveslider/assets/77251765/8c90cb1c-8a43-43b5-b8ce-a254a3456e59" align="right" />
+
+
+```kotlin
+ var sliderValue by remember { mutableStateOf(0.4F) }
+
+ WaveSlider(
+     value = sliderValue,
+     onValueChange = { sliderValue = it }
+)
+```
