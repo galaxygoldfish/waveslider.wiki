@@ -116,3 +116,8 @@ WaveSlider(
 ```
 
 ![WaveSliderThumbOptions](https://github.com/galaxygoldfish/waveslider/assets/77251765/e76c5aa2-0d42-4946-9a02-0873a3c7774d)
+
+
+### Contributing
+
+As always, if you run into any bug or unwanted behavior, or have a feature to add, please open an issue or pull request 👨🏻‍💻
