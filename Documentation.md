@@ -67,7 +67,6 @@ To experiment with the different animation options, [download the demo applicati
 
 ```kotlin
 WaveSlider(
-    ..
     enabled = false
 )
 ```
