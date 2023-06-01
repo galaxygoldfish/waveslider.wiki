@@ -43,12 +43,12 @@ The main component of the library is the ```WaveSlider()``` composable, which ca
 
 ### Customizing animation
 
-By default, the wave animates indefinitely and flattens when the user adjusts the slider, however this behavior is customizable with the [WaveAnimationOptions](https://github.com/galaxygoldfish/waveslider/blob/main/waveslider/src/main/java/com/galaxygoldfish/waveslider/WaveAnimationOptions.kt) class. To use it, supply an instance of that class for the ```animationOptions``` parameter.
+By default, the wave animates indefinitely and flattens when the user adjusts the slider, however this behavior is customizable with the [WaveAnimationOptions](https://github.com/galaxygoldfish/waveslider/blob/main/waveslider/src/main/java/com/galaxygoldfish/waveslider/WaveAnimationOptions.kt) class. To use it, supply the ```animationOptions``` parameter.
 
 ```kotlin
  WaveSlider(
      ..
-     animationOptions = WaveAnimationOptions(
+     animationOptions = WaveSliderDefaults.animationOptions(
           animateWave = true, // Whether to animate the wave
           reverseDirection = false, // When true, the wave's direction will be to the left
           flatlineOnDrag = true, // Whether to flatten the wave when dragging the slider
@@ -124,9 +124,21 @@ Additionally, if you would like to fine tune the amplitude and frequency of the 
 ```kotlin
 WavySlider(
     ..
-    amplitude = 20F,
-    frequency = 0.05F
+    waveOptions = WaveSliderDefaults.waveOptions(
+        frequency = 0.05F,
+        amplitude = 20F
+    )
 )
+```
+
+### Adding steps
+
+Behaving like the Material ```Slider``` component, WaveSlider supports it in the same manner
+
+```kotlin
+WaveSlider(
+    ..
+    steps = 5
 ```
 
 ### Contributing
